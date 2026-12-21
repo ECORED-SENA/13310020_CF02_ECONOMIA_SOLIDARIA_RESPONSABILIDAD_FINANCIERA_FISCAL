@@ -177,25 +177,25 @@ export default {
             {
               id: 'a',
               texto:
-                'Identificar áreas responsables, niveles de autoridad y competencias para decidir.',
+                'Áreas responsables, niveles de autoridad y competencias para decidir.',
               esCorrecta: true,
             },
             {
               id: 'b',
               texto:
-                'Identificar áreas solicitantes sin revisar quién debe aprobar sus requerimientos.',
+                'Áreas solicitantes sin revisar quién debe aprobar sus requerimientos.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'Identificar canales de envío sin definir responsables de las decisiones internas.',
+                'Canales de envío sin definir responsables de las decisiones internas.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Identificar instrumentos para recopilar cifras sin reconocer niveles de decisión.',
+                'Instrumentos para recopilar cifras sin reconocer niveles de decisión.',
               esCorrecta: false,
             },
           ],
@@ -523,25 +523,25 @@ export default {
             {
               id: 'a',
               texto:
-                'La factura y la exógena informan únicamente pagos realizados y tienen siempre la misma función tributaria.',
+                'La factura y la información exógena informan únicamente pagos realizados y tienen siempre la misma función tributaria.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'La factura reporta operaciones con terceros y la exógena reemplaza la documentación exigida en cada venta.',
+                'La factura reporta operaciones con terceros y la información exógena reemplaza la documentación exigida en cada venta.',
               esCorrecta: false,
             },
             {
               id: 'c',
               texto:
-                'La factura y la exógena sustituyen todos los soportes y eliminan la conciliación previa de cada operación.',
+                'La factura y la información exógena sustituyen todos los soportes y eliminan la conciliación previa de cada operación.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'La factura electrónica documenta operaciones sujetas a facturación y la exógena reporta datos de terceros.',
+                'La factura electrónica documenta operaciones sujetas a facturación y la información exógena reporta datos de terceros.',
               esCorrecta: true,
             },
           ],

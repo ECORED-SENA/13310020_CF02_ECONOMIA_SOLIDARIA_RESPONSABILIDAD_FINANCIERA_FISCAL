@@ -313,8 +313,8 @@
       p Los canales de comunicación presupuestal permiten solicitar, recibir, revisar y corregir la información aportada por las áreas. Para conservar la trazabilidad, la organización debe definir medios oficiales, fechas, soportes y responsables, de manera que pueda identificarse quién originó, verificó, modificó y aprobó cada dato.
       p.mb-5 Los principales medios utilizados cumplen funciones diferentes dentro del flujo de información presupuestal:
       .row.justify-content-center.mb-5
-        .col-xl-10
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in")
+        .col-xl-10(data-aos="zoom-in")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Formato institucional").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permite recopilar solicitudes mediante una estructura uniforme con necesidad, justificación, cantidades, valores, fechas y responsables. Debe verificarse que los campos requeridos estén diligenciados.
             .row(titulo="Correo electrónico institucional").ajuste-cajaAcordion.ajuste-vineta
@@ -435,8 +435,8 @@
       p Los instrumentos de recolección permiten registrar y sustentar necesidades, actividades, cantidades, valores y fechas mediante estructuras uniformes. Su selección depende del tipo de información requerida y debe facilitar la comparación, consolidación y verificación de los datos, así como la identificación de responsables, versiones y documentos de respaldo.
       p.mb-5 Para recopilar las necesidades y relacionarlas con las actividades previstas, pueden utilizarse los siguientes instrumentos:
       .bg-carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones
               .row.justify-content-center.mb-3
                 .col-12
@@ -481,8 +481,8 @@
                 p.mb-0.text-center Recopila necesidades, preferencias y expectativas de los miembros para sustentar programas educativos, solidarios o de bienestar. Genera resultados consolidados de la consulta.
       p.mb-5 La información recopilada debe complementarse con instrumentos que permitan comprobar requisitos, antecedentes, valores y compromisos presupuestales:
       .row.align-items-center.mb-3
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Lista de verificación").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Confirma el cumplimiento de requisitos y anexos obligatorios antes de revisar una solicitud. La evidencia corresponde a la lista diligenciada.
             .row(titulo="Reporte contable histórico").ajuste-cajaAcordion.ajuste-vineta
@@ -496,8 +496,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img30.png", alt="" style="width: 500px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Inventario de bienes").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Identifica la existencia, estado, ubicación y necesidad de reposición de los bienes. Permite proyectar compras, mantenimiento o reemplazos y se sustenta con inventarios y diagnósticos actualizados.
             .row(titulo="Cotizaciones").ajuste-cajaAcordion.ajuste-vineta
@@ -515,7 +515,7 @@
             h4 Anexo 3. Caso aplicado de recolección y sustentación de información presupuestal
             p.mb-0 Profundice en la aplicación de los instrumentos mediante una solicitud presupuestal que integra necesidades, soportes, valores y cálculos para organizar y validar la información.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_03_Recoleccion_Sustentacion_Informacion.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_03_Recolección_Sustentación_Información.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador

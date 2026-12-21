@@ -8,7 +8,7 @@
         h1 Sanciones y prevención del incumplimiento tributario
       p.mb-5 El incumplimiento tributario puede generar intereses, sanciones económicas, requerimientos administrativos y otras consecuencias para la organización. Su prevención exige conocer las disposiciones aplicables, identificar oportunamente errores u omisiones y establecer controles sobre declaraciones, reportes, documentos y pagos. La corrección adecuada reduce riesgos, mientras que las conductas deliberadas de evasión pueden producir consecuencias más graves.
       #t_5_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-        h2 5.1 Estatuto Tributario, UVT y principales sancione
+        h2 5.1 Estatuto Tributario, UVT y principales sanciones
       p El Estatuto Tributario regula los impuestos nacionales administrados por la DIAN, sus procedimientos y el régimen sancionatorio. Su aplicación considera lesividad, proporcionalidad, gradualidad y favorabilidad. La UVT permite expresar valores tributarios actualizables; para 2026 corresponde a #[b $52.374] y debe aplicarse según el año pertinente.
       p.mb-5 Las situaciones relacionadas con las declaraciones pueden diferenciarse según el tipo de incumplimiento y la posible consecuencia aplicable:
       .bg-slider.mb-5
@@ -48,8 +48,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img5.png", alt="" style="width: 320px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Información exógena incompleta o errónea").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Comprende reportes no presentados, enviados fuera del plazo o con inconsistencias. La consecuencia depende de la información afectada y de las condiciones legales. Se previene validando identificaciones, conceptos y valores antes de transmitir los archivos.
             .row(titulo="Incumplimiento en la facturación").ajuste-cajaAcordion.ajuste-vineta
@@ -192,8 +192,8 @@
                     img(src='@/assets/curso/temas/t5/img17.png', alt='' style="max-width: 500px").m-auto
       p.mb-5 Durante la preparación de declaraciones y reportes, los controles permiten detectar diferencias entre documentos, registros y terceros:
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Conciliación de ingresos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Compara facturación, contabilidad, bancos y cuentas por cobrar para detectar omisiones o duplicidades. El área contable realiza esta revisión y conserva como evidencia el informe de conciliación mensual.
             .row(titulo="Verificación de egresos").ajuste-cajaAcordion.ajuste-vineta

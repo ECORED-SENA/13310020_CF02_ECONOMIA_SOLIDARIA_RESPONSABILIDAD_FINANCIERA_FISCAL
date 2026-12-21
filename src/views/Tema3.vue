@@ -12,8 +12,8 @@
       p El plan de trabajo organiza las actividades necesarias para alcanzar los objetivos presupuestales y relaciona cada acción con metas, tiempos, responsables y recursos. También debe definir fuentes de financiación, productos, indicadores, riesgos, controles y evidencias, de modo que las solicitudes puedan justificarse antes de incorporarse al presupuesto.
       p.mb-5 Los elementos iniciales permiten establecer qué necesidad será atendida, qué resultado se espera y cómo se comprobará su cumplimiento:
       .bg-carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones
               .row.justify-content-center.mb-3
                 .col-12
@@ -221,8 +221,8 @@
               p.mb-0 Aporta saldos pendientes, vencimientos y acuerdos de pago. Su utilización presupuestal requiere diferenciar cartera corriente, vencida y de difícil recuperación para evitar proyectar como disponible la totalidad de los valores pendientes.
       p.mb-5 Otras fuentes requieren analizar precios, convenios, rendimientos, saldos restringidos y fechas probables de recaudo antes de incorporarlas al presupuesto:
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Tarifas de servicios").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Los precios aprobados permiten calcular los recursos según el volumen de servicios previsto. Deben utilizarse tarifas vigentes y autorizadas, relacionadas con cantidades o niveles de actividad razonablemente estimados.
             .row(titulo="Convenios y proyectos").ajuste-cajaAcordion.ajuste-vineta
@@ -722,7 +722,7 @@
         figcaption Video. “Del presupuesto aprobado a la mejora: ejecución y seguimiento”
       p.mb-5 La aplicación de estos conceptos permite analizar la ejecución del presupuesto y determinar las decisiones requeridas ante las variaciones identificadas:
       .row.justify-content-center.align-items-center.mb-5
-        .col-xl-10
+        .col-xl-11
           .caja-2(data-aos="zoom-in")
             h5 Ejemplo aplicado
             p Una cooperativa agropecuaria aprueba $58.000.000 para transporte y distribución de productos. Al finalizar el tercer trimestre, ha comprometido $49.000.000 mediante contratos de transporte, ha recibido servicios por $46.500.000 y ha pagado $43.000.000. Además, el aumento del precio de los combustibles hace prever que la partida será insuficiente para finalizar el año.

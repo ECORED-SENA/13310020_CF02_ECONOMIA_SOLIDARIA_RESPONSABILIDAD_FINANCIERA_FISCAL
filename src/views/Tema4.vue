@@ -54,8 +54,8 @@
               p.mb-0 Identifica condiciones particulares relacionadas con las actividades y obligaciones de la entidad, como su pertenencia a determinado régimen tributario. Deben mantenerse acordes con la situación vigente.
       p.mb-5 Otros datos requieren revisión cuando se presentan cambios en la estructura, los responsables o los lugares desde los cuales funciona la organización:
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Representación legal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Registra a la persona facultada para actuar en nombre de la entidad. Cuando exista un nuevo nombramiento, retiro o cambio de identificación, debe determinarse si corresponde actualizar esta información.
             .row(titulo="Contador y revisor fiscal").ajuste-cajaAcordion.ajuste-vineta
@@ -346,8 +346,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t4/img20.png", alt="" style="width: 300px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Información exógena").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Reporta datos de operaciones con terceros cuando la organización cumple las condiciones establecidas para el año gravable. Deben identificarse formatos, conceptos, cuantías, terceros, especificaciones y plazos correspondientes.
             .row(titulo="Firma electrónica").ajuste-cajaAcordion.ajuste-vineta
@@ -617,8 +617,8 @@
       p La planeación tributaria organiza anticipadamente las responsabilidades identificadas y establece cuándo deben prepararse, revisarse, presentarse y pagarse. También relaciona cada obligación con la información necesaria, sus responsables, la disponibilidad de recursos y las evidencias de cumplimiento. El calendario interno debe actualizarse con base en los vencimientos oficiales nacionales y territoriales.
       p.mb-5 La primera parte de la planeación permite establecer qué obligación debe atenderse, a qué periodo corresponde y qué recursos requiere:
       .bg-carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones
               .row.justify-content-center.mb-3
                 .col-12
@@ -670,8 +670,8 @@
                 p.mb-0.text-center Comprende los valores recaudados, retenidos o provisionados que deben mantenerse disponibles para atender oportunamente la obligación tributaria.
       p.mb-5 La segunda parte asigna funciones y establece cómo se documentará y controlará cada cumplimiento:
       .row.align-items-center.mb-3
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Responsable de preparación").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Reporta datos de operaciones con terceros cuando la organización cumple las condiciones establecidas para el año gravable. Deben identificarse formatos, conceptos, cuantías, terceros, especificaciones y plazos correspondientes.
             .row(titulo="Responsable de revisión").ajuste-cajaAcordion.ajuste-vineta
@@ -685,8 +685,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t4/img29.png", alt="" style="width: 500px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Evidencia").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se conservan declaraciones, recibos, formularios, archivos y constancias que permitan demostrar el cumplimiento, organizados por obligación y periodo.
             .row(titulo="Seguimiento").ajuste-cajaAcordion.ajuste-vineta
@@ -705,7 +705,7 @@
             h4 Anexo 4. Caso aplicado de planeación tributaria y calendario de obligaciones
             p.mb-0 Profundice en la aplicación de la planeación tributaria mediante un caso que integra obligaciones, responsables, fechas, recursos, controles y evidencias para organizar oportunamente su cumplimiento.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_04_Planeacion_Tributaria_Obligaciones.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_04_PlaneaciónTributaria_Obligaciones.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 

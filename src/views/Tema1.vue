@@ -12,8 +12,8 @@
       p El presupuesto es una estimación organizada de los recursos, ingresos, costos, gastos e inversiones previstos para un periodo. Permite convertir necesidades y objetivos en valores monetarios, establecer prioridades y apoyar la toma de decisiones. Se orienta hacia el futuro y se diferencia de las operaciones efectivamente ejecutadas durante el periodo. 
       p.mb-5 Para estructurar el presupuesto, es necesario integrar varios elementos que permiten organizar las proyecciones y orientar su ejecución. A continuación, se presenta la primera parte:
       .row.align-items-center.mb-3
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Periodo presupuestal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Tiempo durante el cual se proyectan y controlan los recursos. Por ejemplo, un presupuesto anual de enero a diciembre.
             .row(titulo="Objetivos").ajuste-cajaAcordion.ajuste-vineta
@@ -27,8 +27,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img2.png", alt="" style="width: 500px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Costos proyectados").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Recursos directamente relacionados con la prestación de servicios o producción de bienes, como materiales e insumos.
             .row(titulo="Gastos proyectados").ajuste-cajaAcordion.ajuste-vineta
@@ -37,8 +37,8 @@
               p.mb-3 Recursos destinados a adquirir o mejorar bienes de uso prolongado, como equipos, adecuaciones o herramientas tecnológicas.
       p.mb-5 La segunda parte de los elementos son los que se presentan a continuación:
       .bg-carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones
               .row.justify-content-center.mb-3
                 .col-12
@@ -361,10 +361,10 @@
             figure
               img(src='@/assets/curso/temas/t1/img17.svg', alt='' style="max-width: 85px").m-auto
           .col-xl.mb-4.mb-lg-0
-            h4 Anexo 1. Ejemplo aplicado etapas del proceso presupuestal
-            p.mb-0 Consulte el documento “#[b Anexo 1. Ejemplo aplicado etapa del proceso presupuestal]” y profundice sobre programación, seguimiento y resultado.
+            h4 Anexo 1. Ejemplo aplicado a las etapas del proceso presupuestal
+            p.mb-0 Consulte el documento “#[b Anexo 1. Ejemplo aplicado a las etapas del proceso presupuestal]” y profundice sobre programación, seguimiento y resultado.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Etapas_Proceso_Presupuestal.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_01_Etapas_Proceso_Presupuestal.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       p.mb-0 En conjunto, estas etapas permiten transformar las necesidades institucionales en una programación financiera ordenada, con responsabilidades definidas y criterios para comparar lo previsto con lo ejecutado.
@@ -374,12 +374,12 @@
       p Las políticas presupuestales establecen criterios para orientar la gestión de los recursos; los controles permiten comprobar que esas orientaciones se cumplan. Aunque se relacionan, cumplen funciones diferentes y deben responder a las competencias, estatutos, reglamentos y procedimientos establecidos por la organización.
       p.mb-5 Estas políticas establecen criterios para proyectar, priorizar y autorizar los recursos antes y durante la formulación presupuestal:
       .row.align-items-center.mb-3
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Periodo presupuestal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Define la fecha inicial y final de la planeación. Su aplicación permite elaborar un presupuesto anual y establecer periodos de seguimiento, por ejemplo, mensual o trimestral.
             .row(titulo="Proyección de ingresos").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Establece los criterios para calcular los recursos esperados. Para realizar las estimaciones pueden utilizarse información histórica, contratos, convenios y proyecciones relacionadas con los servicios.
+              p.mb-3 Establece los criterios para calcular los recursos esperados. Para realizar las estimaciones puede utilizarse información histórica, contratos, convenios y proyecciones relacionadas con los servicios.
             .row(titulo="Priorización de recursos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Determina el orden para atender necesidades y proyectos. Permite priorizar obligaciones, funcionamiento y programas sociales previamente aprobados según las condiciones de la organización.
         .col-xl-auto(data-aos="fade-left")
@@ -389,8 +389,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img19.png", alt="" style="width: 500px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Límites de gastos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Fija montos máximos por área, actividad o concepto. Puede establecer topes para honorarios, materiales, desplazamientos, compras u otros conceptos incluidos en el presupuesto.
             .row(titulo="Niveles de autorización").ajuste-cajaAcordion.ajuste-vineta
@@ -551,8 +551,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img27.png", alt="" style="width: 300px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Necesidad identificada").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permite estimar los recursos requeridos para atender una situación que afecta a los asociados o a la comunidad. Puede sustentarse mediante diagnósticos, solicitudes o consultas participativas.
             .row(titulo="Objetivo").ajuste-cajaAcordion.ajuste-vineta
@@ -616,7 +616,7 @@
             h4 Anexo 2. Caso aplicado de seguimiento financiero y social en una organización solidaria
             p.mb-0 Consulte el documento “#[b Anexo 2. Caso aplicado de seguimiento financiero y social en una organización solidaria]” y profundice sobre la relación entre presupuesto, planeación y finalidad social.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_02_Seguimiento_Financiero_Social.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_02_Seguimiento_Financiero_Social.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       p.mb-0 El presupuesto convierte los planes de una organización solidaria en proyecciones financieras que orientan la asignación y el control de los recursos. Su adecuada gestión permite identificar variaciones, atender necesidades de los asociados y relacionar la sostenibilidad financiera con la participación y la finalidad social.

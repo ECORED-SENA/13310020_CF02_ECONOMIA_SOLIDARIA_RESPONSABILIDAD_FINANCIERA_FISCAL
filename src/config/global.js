@@ -52,7 +52,7 @@ export default {
           },
           {
             numero: '1.4',
-            titulo: 'Políticas y controles presupuestale',
+            titulo: 'Políticas y controles presupuestales',
             hash: 't_1_4',
           },
           {
@@ -283,12 +283,12 @@ export default {
     {
       termino: 'IVA',
       significado:
-        'impuesto sobre las ventas generado en determinadas operaciones de venta de bienes y prestación de servicios.',
+        ' impuesto sobre las ventas generado en determinadas operaciones de venta de bienes y prestación de servicios.',
     },
     {
       termino: 'NIT',
       significado:
-        'número de Identificación Tributaria asignado para individualizar a una persona o entidad frente a la administración tributaria.',
+        ' Número de Identificación Tributaria asignado para individualizar a una persona o entidad frente a la administración tributaria.',
     },
     {
       termino: 'Presupuesto',
@@ -298,7 +298,7 @@ export default {
     {
       termino: 'RUT',
       significado:
-        'registro Único Tributario utilizado para identificar, ubicar y clasificar a los sujetos con obligaciones administradas por la DIAN.',
+        ' Registro Único Tributario utilizado para identificar, ubicar y clasificar a los sujetos con obligaciones administradas por la DIAN.',
     },
     {
       termino: 'UVT',
@@ -315,12 +315,12 @@ export default {
     {
       referencia:
         'Congreso de la República de Colombia. (1988, 23 de diciembre). Ley 79 de 1988. Por la cual se actualiza la legislación cooperativa. SUIN-Juriscol.',
-      link: 'https://www.suin-juriscol.gov.co/viewdocument.asp?ruta=leyes%2F1625669',
+      link: '',
     },
     {
       referencia:
         'Congreso de la República de Colombia. (1998, 4 de agosto). Ley 454 de 1998. Por la cual se determina el marco conceptual que regula la economía solidaria, se transforma el Departamento Administrativo Nacional de Cooperativas en el Departamento Administrativo Nacional de la Economía Solidaria, se crea la Superintendencia de la Economía Solidaria, se crea el Fondo de Garantías para las Cooperativas Financieras y de Ahorro y Crédito, se dictan normas sobre la actividad financiera de las entidades de naturaleza cooperativa y se expiden otras disposiciones. SUIN-Juriscol.',
-      link: 'https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes%2F1660557',
+      link: '',
     },
     {
       referencia:
@@ -330,16 +330,16 @@ export default {
     {
       referencia:
         'Congreso de la República de Colombia. (2022, 13 de diciembre). Ley 2277 de 2022. Por medio de la cual se adopta una reforma tributaria para la igualdad y la justicia social y se dictan otras disposiciones. SUIN-Juriscol.',
-      link: 'https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes%2F30045028',
+      link: '',
     },
     {
       referencia:
-        'Dirección de Impuestos y Aduanas Nacionales. (s. f.-a). Actualización [Régimen Tributario Especial]. Recuperado el 14 de septiembre de 2026, de',
+        'Dirección de Impuestos y Aduanas Nacionales. (s. f.-a). Actualización [Régimen Tributario Especial]. Recuperado el 14 de septiembre de 2026. ',
       link: 'https://www.dian.gov.co/impuestos/sociedades/Regimen-Tributario-Especial-RTE/Actualizacion/Paginas/default.aspx',
     },
     {
       referencia:
-        'Dirección de Impuestos y Aduanas Nacionales. (s. f.-b). Calendario tributario. Recuperado el 14 de septiembre de 2026, de',
+        'Dirección de Impuestos y Aduanas Nacionales. (s. f.-b). Calendario tributario. Recuperado el 14 de septiembre de 2026. ',
       link: 'https://www.dian.gov.co/Paginas/CalendarioTributario.aspx',
     },
     {
@@ -354,7 +354,7 @@ export default {
     },
     {
       referencia:
-        'Dirección de Impuestos y Aduanas Nacionales. (s. f.-e). Normatividad [Información exógena tributaria]. Recuperado el 14 de septiembre de 2026, de',
+        'Dirección de Impuestos y Aduanas Nacionales. (s. f.-e). Normatividad [Información exógena tributaria]. Recuperado el 14 de septiembre de 2026. ',
       link: 'https://www.dian.gov.co/impuestos/sociedades/exogenatributaria/normatividad/paginas/default.aspx',
     },
     {
@@ -385,7 +385,7 @@ export default {
     {
       referencia:
         'Presidencia de la República de Colombia. (1989, 30 de marzo). Decreto 624 de 1989. Por el cual se expide el Estatuto Tributario de los impuestos administrados por la Dirección General de Impuestos Nacionales. SUIN-Juriscol.',
-      link: 'https://suin-juriscol.gov.co/viewDocument.asp?id=1132325',
+      link: '',
     },
     {
       referencia:
@@ -400,7 +400,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -463,13 +463,13 @@ export default {
         },
         {
           nombre: 'María Carolina Tamayo López',
-          cargo: 'Locución',
+          cargo: 'Locutora',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
           nombre: 'German Acosta Ramos',
-          cargo: 'Locución',
+          cargo: 'Locutor',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
@@ -480,7 +480,7 @@ export default {
       autores: [
         {
           nombre: 'Aixa Natalia Sendoya Fernández',
-          cargo: 'Validador de recursos educativos digitales',
+          cargo: 'Validadora de recursos educativos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
