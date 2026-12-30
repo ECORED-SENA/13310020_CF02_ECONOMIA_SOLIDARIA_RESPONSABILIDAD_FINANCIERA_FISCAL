@@ -718,8 +718,8 @@
       p.mb-5 Se invita a profundizar en cómo se ejecuta y controla el presupuesto, cómo se interpretan las variaciones y qué criterios orientan los ajustes autorizados y las acciones de mejora mediante el siguiente video:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2IzaQ6tiGVw?si=nmwlx8ecFj7Bzhp6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. “Del presupuesto aprobado a la mejora: ejecución y seguimiento”
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/60M8hGkZ5gM?si=BYM8a1Ufk-T5RwLL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. Del presupuesto aprobado a la mejora: ejecución y seguimiento
       p.mb-5 La aplicación de estos conceptos permite analizar la ejecución del presupuesto y determinar las decisiones requeridas ante las variaciones identificadas:
       .row.justify-content-center.align-items-center.mb-5
         .col-xl-11
